@@ -1,0 +1,777 @@
+<!DOCTYPE html><html>
+<head>
+    <title>Vantilo AI - Digital Marketing Assistant</title><style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f7f5ff;
+        color: #25213b;
+    }
+
+    header {
+        background-color: #302078;
+        color: white;
+        text-align: center;
+        padding: 35px;
+    }
+
+    nav {
+        background-color: #211653;
+        padding: 15px;
+        text-align: center;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 15px;
+    }
+
+    .container {
+        text-align: center;
+        padding: 55px 20px;
+    }
+
+    .features {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .card {
+        background: white;
+        padding: 25px;
+        width: 220px;
+        border-radius: 12px;
+        box-shadow: 0 3px 10px #ddd;
+    }
+
+    button {
+        background-color: #6848d8;
+        color: white;
+        padding: 14px 28px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+    footer {
+        background-color: #302078;
+        color: white;
+        text-align: center;
+        padding: 18px;
+    }
+section {
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.card {
+    max-width: 750px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+#about p,
+#contact p {
+    line-height: 1.8;
+}
+
+#features .card,
+#how-it-works .card {
+    margin: 20px auto;
+}
+
+header {
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+}
+#about,
+#contact {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto !important;
+    text-align: center !important;
+}
+
+#about .card,
+#contact .card {
+    margin: 25px auto !important;
+    text-align: center !important;
+}
+
+#about h2,
+#contact h2 {
+    text-align: center !important;
+}
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif !important;
+}
+
+h1, h2, h3, button, nav a {
+    font-family: 'Poppins', sans-serif !important;
+    font-weight: 600;
+}
+.card {
+    background: white;
+    border-radius: 18px;
+    padding: 30px;
+    margin: 22px auto;
+    max-width: 750px;
+    box-shadow: 0 8px 25px rgba(30, 50, 100, 0.08);
+    border: 1px solid #e8ecf8;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(30, 50, 100, 0.15);
+}
+
+.card h3 {
+    color: #263b75;
+    font-size: 21px;
+}
+
+.card p {
+    color: #65708a;
+    line-height: 1.8;
+}
+header {
+    background: linear-gradient(135deg, #101a40, #3949ab, #7655c9);
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+    border-radius: 0 0 45px 45px;
+}
+
+header h1 {
+    font-size: 55px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 19px;
+    max-width: 650px;
+    margin: 20px auto;
+    line-height: 1.8;
+    color: #eeeeff;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 36px;
+    }
+
+    header {
+        padding: 65px 15px;
+    }
+}
+nav {
+    background: #101a40;
+    padding: 20px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #b9a5ff;
+    border-bottom: 2px solid #b9a5ff;
+    padding-bottom: 6px;
+}
+#features .card {
+    display: inline-block;
+    width: 29%;
+    min-height: 190px;
+    margin: 15px 1%;
+    vertical-align: top;
+    box-sizing: border-box;
+}
+
+#features {
+    max-width: 1200px;
+    margin: auto;
+}
+
+@media (max-width: 800px) {
+    #features .card {
+        width: 44%;
+    }
+}
+
+@media (max-width: 550px) {
+    #features .card {
+        width: 90%;
+    }
+}
+body {
+    background: linear-gradient(180deg, #f5f7ff, #eef0ff, #ffffff);
+}
+
+section h2 {
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+section > p {
+    color: #68738d;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+footer {
+    background: linear-gradient(135deg, #101a40, #3949ab);
+    padding: 45px 20px;
+    border-radius: 35px 35px 0 0;
+}
+</style>
+
+<script src="https://cdn.botpress.cloud/webchat/v5.0/inject.js"></script>
+<script src="https://files.bpcontent.cloud/2026/11/29/16/20261129165307-LE3KOLTU.js" defer></script>
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7ff;
+    color: #202b46;
+}
+
+header {
+    background: linear-gradient(135deg, #101a40, #263b75);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+header h1 {
+    font-size: 48px;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 18px;
+    color: #dce5ff;
+}
+
+nav {
+    background: #17264f;
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a9baff;
+}
+
+section {
+    padding: 65px 25px;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    color: #17264f;
+}
+
+button {
+    background: #4169e1;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #263b75;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    margin: 15px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+footer {
+    background: #101a40;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 34px;
+    }
+
+    nav a {
+        margin: 7px;
+        display: inline-block;
+    }
+}
+.start-btn {
+    display: inline-block;
+    background: #4169e1;
+    color: white;
+    padding: 15px 32px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.start-btn:hover {
+    background: #263b75;
+    transform: translateY(-3px);
+}
+</style>
+</head><body><header>
+    <h1>Vantilo AI</h1>
+    <p>Your Smart Digital Marketing Assistant</p>
+</header><nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#how-it-works">How It Works</a>
+    <a href="#contact">Contact</a>
+</nav><section class="container" id="home">
+    <h2>Grow Your Business With AI</h2>
+    <p>Create captions, hashtags and promotional content easily.</p>
+    <button onclick="alert('Welcome to Vantilo AI!')"><a href="#features" class="start-btn">
+    Explore Our AI Tools →
+</a></button>
+</section><section id="features">
+    <h2 style="text-align:center;">Our Features</h2><div class="features">
+
+    <div class="card">
+        <h3>AI Chatbot</h3>
+        <p>Get marketing guidance and business ideas.</p>
+    </div>
+
+    <div class="card">
+        <h3>Caption Generator</h3>
+        <p>Create attractive social media captions.</p>
+    </div>
+
+    <div class="card">
+        <h3>Hashtag Generator</h3>
+        <p>Find useful hashtags for your posts.</p>
+    </div>
+
+    <div class="card">
+        <h3>Poster Generator</h3>
+        <p>Create promotional posters for your business.</p>
+    </div>
+
+</div>
+
+</section><section class="container" id="about">
+    <h2>About Vantilo AI</h2>
+    <p>Vantilo AI helps small businesses improve their digital marketing using AI-powered tools.</p>
+</section><section class="container" id="contact">
+    <h2>Contact Us</h2>
+    <p>Start growing your business with Vantilo AI.</p>
+</section><footer>
+    <p>© 2026 Vantilo AI | All Rights Reserved</p>
+</footer>
+
+<section class="container" id="caption">
+    <h2>AI Caption Generator</h2>
+
+    <p>Enter your product or business name:</p>
+
+    <input type="text" id="product"
+    placeholder="Example: Handmade Jewellery">
+
+    <br><br>
+
+    <button onclick="generateCaption()">
+        Generate Caption
+    </button>
+
+    <h3>Your Caption:</h3>
+
+    <p id="result">Your caption will appear here.</p>
+</section>
+
+<script>
+function generateCaption() {
+    var product = document.getElementById("product").value;
+
+    if (product == "") {
+        alert("Please enter a product name!");
+    } else {
+        document.getElementById("result").innerHTML =
+        "Discover our amazing " + product +
+        "! ✨ Shop now and make every moment special. ❤️ #SmallBusiness #ShopNow";
+    }
+}
+</script>
+
+<!-- AI Hashtag Generator -->
+
+<section id="hashtag-generator" style="text-align:center; padding:40px;">
+
+<h2>AI Hashtag Generator</h2>
+
+<p>Enter your product or business name:</p>
+
+<input type="text" id="hashtagInput"
+placeholder="Example: Handmade Jewellery">
+
+<br><br>
+
+<button onclick="generateHashtags()"
+style="background:#4169e1; color:white; padding:12px 25px; border:0; border-radius:8px;">
+
+Generate Hashtags
+
+</button>
+
+<h3>Your Hashtags:</h3>
+
+<p id="hashtagResult"></p>
+
+</section>
+
+<script>
+
+function generateHashtags() {
+
+var product = document.getElementById("hashtagInput").value;
+
+if (product.trim() === "") {
+alert("Please enter a product name!");
+return;
+}
+
+var words = product.trim().split(/\s+/);
+
+var hashtag = "#" + words.join("");
+
+var result = hashtag + " #SmallBusiness #ShopNow #Trending #BusinessGrowth #VantiloAI";
+
+document.getElementById("hashtagResult").innerText = result;
+
+}
+
+</script>
+
+<!-- AI Promotional Poster Generator -->
+
+<section id="poster-generator" style="text-align:center; padding:40px;">
+
+<h2>AI Promotional Poster Generator</h2>
+
+<p>Create beautiful promotional posters for your business!</p>
+
+<input type="text" id="businessName"
+placeholder="Enter Business Name">
+
+<br><br>
+
+<input type="text" id="productName"
+placeholder="Enter Product Name">
+
+<br><br>
+
+<input type="text" id="offer"
+placeholder="Enter Offer (Example: 20% OFF)">
+
+<br><br>
+
+<textarea id="promoMessage"
+placeholder="Enter Promotional Message"></textarea>
+
+<br><br>
+
+<button onclick="generatePoster()">
+Generate Poster
+</button>
+
+<br><br>
+
+<canvas id="posterCanvas"
+width="600" height="600"
+style="max-width:100%; border:2px solid purple;">
+</canvas>
+
+<br><br>
+
+<a id="downloadPoster"
+style="display:none;"
+download="VantiloAI_Poster.png">
+Download Poster
+</a>
+
+</section>
+<script>
+
+function generatePoster() {
+
+var business = document.getElementById("businessName").value;
+var product = document.getElementById("productName").value;
+var offer = document.getElementById("offer").value;
+var message = document.getElementById("promoMessage").value;
+
+if (business.trim() === "" || product.trim() === "") {
+alert("Please enter business and product names!");
+return;
+}
+
+var canvas = document.getElementById("posterCanvas");
+var ctx = canvas.getContext("2d");
+
+canvas.width = 600;
+canvas.height = 600;
+
+// Purple gradient background
+var gradient = ctx.createLinearGradient(0, 0, 600, 600);
+
+gradient.addColorStop(0, "#32105c");
+gradient.addColorStop(0.5, "#7545bd");
+gradient.addColorStop(1, "#c5a6ff");
+
+ctx.fillStyle = gradient;
+ctx.fillRect(0, 0, 600, 600);
+
+// Decorative circles
+ctx.fillStyle = "rgba(255,255,255,0.12)";
+ctx.beginPath();
+ctx.arc(550, 70, 100, 0, Math.PI * 2);
+ctx.fill();
+
+ctx.beginPath();
+ctx.arc(40, 560, 120, 0, Math.PI * 2);
+ctx.fill();
+
+// Business name
+ctx.textAlign = "center";
+ctx.fillStyle = "#ffffff";
+
+ctx.font = "bold 36px Arial";
+ctx.fillText(business, 300, 115, 520);
+
+// Decorative line
+ctx.fillStyle = "#e6d5ff";
+ctx.fillRect(160, 145, 280, 4);
+
+// Special offer
+ctx.font = "bold 30px Arial";
+ctx.fillText("SPECIAL OFFER", 300, 225);
+
+// Offer box
+ctx.fillStyle = "#ffffff";
+ctx.fillRect(100, 260, 400, 100);
+
+// Offer text
+ctx.fillStyle = "#512080";
+ctx.font = "bold 48px Arial";
+ctx.fillText(offer || "SHOP NOW", 300, 325, 370);
+
+// Product name
+ctx.fillStyle = "#ffffff";
+ctx.font = "bold 34px Arial";
+ctx.fillText(product, 300, 425, 520);
+
+// Promotional message
+ctx.font = "20px Arial";
+ctx.fillText(message.substring(0, 55), 300, 475, 520);
+
+// Footer
+ctx.font = "bold 23px Arial";
+ctx.fillStyle = "#ffffff";
+ctx.fillText("CREATED WITH VANTILO AI", 300, 550);
+
+// Download button
+var download = document.getElementById("downloadPoster");
+
+download.href = canvas.toDataURL("image/png");
+download.style.display = "inline-block";
+
+}
+</script>
+<section id="about">
+    <h2>About Vantilo AI</h2>
+
+    <div class="card">
+        <p>
+            Vantilo AI is an AI-powered digital marketing
+            assistant designed to help small businesses
+            create attractive marketing content easily.
+        </p>
+
+        <p>
+            Our platform helps business owners generate
+            social media captions, hashtags, promotional
+            posters, product descriptions and marketing
+            suggestions using AI.
+        </p>
+
+        <p>
+            Our goal is to make digital marketing easier,
+            faster and more accessible for small businesses.
+        </p>
+    </div>
+</section>
+<section id="features">
+    <h2>Our AI Marketing Features</h2>
+    <p>Everything small businesses need to grow online.</p>
+
+    <div class="card">
+        <h3>✍️ AI Caption Generator</h3>
+        <p>Create attractive social media captions for your products.</p>
+    </div>
+
+    <div class="card">
+        <h3>#️⃣ AI Hashtag Generator</h3>
+        <p>Find relevant hashtags to improve your social media reach.</p>
+    </div>
+
+    <div class="card">
+        <h3>🎨 Promotional Poster Generator</h3>
+        <p>Create attractive promotional posters and download them as PNG images.</p>
+    </div>
+
+    <div class="card">
+        <h3>💡 AI Marketing Suggestions</h3>
+        <p>Get creative marketing ideas and strategies for your business.</p>
+    </div>
+
+    <div class="card">
+        <h3>🛍️ Product Description Generator</h3>
+        <p>Generate engaging descriptions to promote your products.</p>
+    </div>
+
+    <div class="card">
+        <h3>🤖 AI Chatbot Assistant</h3>
+        <p>Get instant marketing assistance through Vantilo AI.</p>
+    </div>
+</section>
+<section id="how-it-works">
+    <h2>How It Works</h2>
+    <p>Start promoting your business in three simple steps.</p>
+
+    <div class="card">
+        <h3>01. Choose a Tool</h3>
+        <p>Select the AI marketing feature you need.</p>
+    </div>
+
+    <div class="card">
+        <h3>02. Enter Your Details</h3>
+        <p>Provide your product or business information.</p>
+    </div>
+
+    <div class="card">
+        <h3>03. Generate & Grow</h3>
+        <p>Get creative marketing content and use it to promote your business.</p>
+    </div>
+</section>
+<section id="contact">
+    <h2>Contact Us</h2>
+    <div class="card">
+        <p>Need help with your digital marketing?</p>
+        <p>Vantilo AI is here to support your business.</p>
+        <p>Start chatting with our AI Marketing Assistant!</p>
+    </div>
+</section>
+<section id="marketing-tool" class="card">
+    <h2>AI Marketing Suggestions</h2>
+    <p>Get creative marketing ideas and strategies for your business.</p>
+
+    <input type="text" id="businessType" placeholder="Enter your business (e.g. Clothing)">
+    <button onclick="getMarketingIdeas()">Get Marketing Ideas</button>
+
+    <div id="marketingResult"></div>
+</section>
+
+<script>
+function getMarketingIdeas() {
+    let business = document.getElementById("businessType").value.trim();
+    let result = document.getElementById("marketingResult");
+
+    if (business === "") {
+        result.innerHTML = "Please enter your business type.";
+        return;
+    }
+
+    result.innerHTML = `
+        <h3>Marketing Ideas for ${business}</h3>
+        <ol>
+            <li>Share attractive product photos on Instagram.</li>
+            <li>Create short videos and reels.</li>
+            <li>Offer special deals to attract customers.</li>
+            <li>Share customer reviews and feedback.</li>
+            <li>Post regularly on social media.</li>
+        </ol>
+    `;
+}
+</script>
+
+<script>
+function generateDescription() {
+    let name = document.getElementById("productName").value.trim();
+    let details = document.getElementById("productDetails").value.trim();
+    let result = document.getElementById("productResult");
+
+    if (name === "" || details === "") {
+        result.innerHTML = "Please enter product details.";
+        return;
+    }
+
+    result.innerHTML = "<h3>" + name + "</h3><p>Discover our " + name + "! " + details + ". Order yours today!</p>";
+}
+function generateDescription() {
+    let name = document.getElementById("productName").value.trim();
+    let details = document.getElementBy
+
+</body>
+<footer>
+    <h3>Vantilo AI</h3>
+    <p>Your Smart AI Marketing Partner</p>
+    <p>© 2026 Vantilo AI. All Rights Reserved.</p>
+</footer>
+</html>
